@@ -1,0 +1,53 @@
+body {
+    background-color: gray;
+    color: white;
+}
+
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "sans-serif";
+    padding: 16px;
+}
+
+.mainWrapper {
+
+}
+
+.blocks {
+    margin-bottom: 12px;
+}
+
+.wrapper {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.head {
+    padding: 12px;
+    border: 1px dashed #bbb;
+}
+
+.elements {
+    display: flex;
+    gap: 12px;
+}
+
+.element1 {
+    flex: 2;
+    padding: 12px;
+    border: 1px dashed #bbb
+}
+
+.element2 {
+    flex: 1;
+    padding: 12px;
+    border: 1px dashed #bbb;
+}
+
+.bottom {
+     margin-top: 12px;
+     color: #666
+}
